@@ -82,6 +82,7 @@ header p {
 
 main {
     flex: 5;
+    min-width: 0;
 }
 
 aside {
@@ -98,7 +99,9 @@ aside {
 }
 
 .photo-container img {
-    max-width: 300px;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
     margin: 0 auto;
 }
 
@@ -238,9 +241,24 @@ a:hover {
     color: var(--color-accent);
     border-bottom: 2px dashed var(--color-primary);
 }
-
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
 
 @media (max-width: 1023px) {
+    .container {
+        flex-direction: column;
+    }
+
+    main,
+    aside {
+        width: 100%;
+    }
+
     .card {
         flex: 1 1 calc(50% - 20px);
     }

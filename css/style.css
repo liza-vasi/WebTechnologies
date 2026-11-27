@@ -154,11 +154,13 @@ button:hover {
 
 .timeline-list {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 10px;
+    overflow-x: auto;
 }
 
 .timeline-event {
+    
     display: flex;
     align-items: center;
     justify-content: space-between;

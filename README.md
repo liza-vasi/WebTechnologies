@@ -220,12 +220,6 @@ cd lab8
 npm install
 ```
 
-При использовании PowerShell с ограничением выполнения сценариев можно использовать:
-
-```powershell
-npm.cmd install
-```
-
 Запустить сервер:
 
 ```bash
